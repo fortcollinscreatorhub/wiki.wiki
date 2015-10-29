@@ -14,4 +14,6 @@ Skills I have, that you might want to learn:
 
 - FCCH's electronic door lock.
 
+- FCCH's DSL (Internet) connection.
+
 - FCCH's founders plaque display.
