@@ -20,3 +20,4 @@ Wikis are a great way to share instructions, warnings, tips & tricks about
 our equipment.
 
 - [[K40 LASER cutter]]
+- [[CNC Router]]
