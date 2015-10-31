@@ -1,8 +1,8 @@
-History
+## History
 
-Specification 
+## Specification 
 
-How to use
+## How to use
 
-Feed and Speeds
+## Feed and Speeds
 
