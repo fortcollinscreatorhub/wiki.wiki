@@ -4,5 +4,6 @@
 
 ## How to use
 
-## Feed and Speeds
+### G-code
+### Feed and Speeds
 
