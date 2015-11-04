@@ -17,3 +17,5 @@ Skills I have, that you might want to learn:
 - FCCH's DSL (Internet) connection.
 
 - FCCH's founders plaque display.
+
+Contact me via email "swarren at wwwdotorg.org".
