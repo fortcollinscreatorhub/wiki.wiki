@@ -21,3 +21,4 @@ our equipment.
 
 - [[K40 LASER cutter]]
 - [[CNC Router]]
+- [[Vinyl-Cutter]]
