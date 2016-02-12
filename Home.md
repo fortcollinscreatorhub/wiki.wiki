@@ -22,3 +22,7 @@ our equipment.
 - [[K40 LASER cutter]]
 - [[CNC Router]]
 - [[Vinyl-Cutter]]
+
+# Loaner Equipment
+
+A list of [[equipment | Loaner Equipment]] people may allow you to borrow.
