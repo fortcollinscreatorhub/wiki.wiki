@@ -1,3 +1,5 @@
+**(please do not rename or delete this page; the QR code attached to the equipment links here)**
+
 # Purpose
 
 This page documents Fort Collins Creator Hub's K40 LASER cutter.
