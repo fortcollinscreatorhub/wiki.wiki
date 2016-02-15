@@ -1,9 +1,12 @@
-## History
+**(please do not rename or delete this page; the QR code attached to the equipment links here)**
 
-## Specification 
+# History
 
-## How to use
+# Specification 
 
-### G-code
-### Feed and Speeds
+# How to use
+
+## G-code
+
+## Feed and Speeds
 
