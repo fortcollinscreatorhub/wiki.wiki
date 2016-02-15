@@ -1,3 +1,5 @@
+**(please do not rename or delete this page; the QR code attached to the equipment links here)**
+
 Manufacturer: http://www.uscutter.com/
 
 Product sales page: http://www.uscutter.com/USCutter-MH-Series-Vinyl-Cutter-w-Sure-Cuts-A-Lot-Pro-Design-Cut-Software
