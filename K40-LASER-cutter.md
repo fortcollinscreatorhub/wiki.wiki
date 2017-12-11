@@ -6,9 +6,24 @@ This page documents Fort Collins Creator Hub's K40 LASER cutter.
 
 # New Software Flow: K40 Whisperer
 
-TODO: Describe SW flow
+## Data Flow
 
-# Old Software Flow: Corel Draw, 
+1. Produce your design in a vector graphics package. The package must use (or export to) SVG format. If your software doesn't create/export SVG, you can probably use Inkscape to load the file and then save it as SVG. You may have to experiment to see which file export format works best for Inkscape to import.
+1. Load your design into K40 Whisperer software (http://www.scorchworks.com/K40whisperer/k40whisperer.html). This software controls the LASER cutter: In K40 Whisperer, click the "Initialize Laser Cutter" button, use the File->Open menu to load a file, wait while the file is imported, check that the preview looks sane, then click "Raster Engrave" if you want engraving, then click "Vector Cut" if you want vector cutting.
+
+## Tips and Quirks
+
+* Inkscape is cross-platform software; it runs on Linux, Windows, and Mac.
+* K40 Whisperer also runs on any of Linux, Windows, and Mac. Driver installation on Windows is a bit painful, especially if you want it to co-exist with the Corel Draw based LASER plugin. The SW is installed on the laptop attached to the LASER cutter at FCCH. Please don't fiddle with the driver installation! No drivers are required on Linux, although you may have to set up permissions to allow regular users to access the device.
+* Anything that's black in your SVG file will be engraved (treated as a bitmap image) by K40 Whisperer.
+* Anything that's red in your SVG file will be cut (treated as vector data) by K40 Whisperer.
+* Anything that's blue in your SVG will be treated as vector engraving. I haven't worked out quite what this is useful for, or made it work well, yet.
+* All cutting items should have a narrow/this stroke and no fill.
+* Complex objects (especially text) should be converted to paths (in Inkscape, select the object, then use Path menu, Object to Path menu item).
+* K40 Whisperer requires the file to contain information re: co-ordinate scaling. Recent versions of Inkscape (e.g. 0.92) will generate this automatically when creating new files. If you have a problematic file without this information, simply loading/saving it in a recent version of Inkscape may solve this. If not, create a new file in Inkscape, and cut/paste all your objects from an Inkscape window with the old file open, and then save the new file.
+* K40 Whisperer may not always immediately connect to the LASER cutter even if it's plugged in. Make sure the LASER cutter is plugged in. You may need to unplug/plug the USB cable into the laptop and retry clicking the connect button in K40 Whisperer.
+
+# Old Software Flow: Corel Draw, LASER plugin
 
 TODO: Describe SW flow
 
