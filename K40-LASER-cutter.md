@@ -13,7 +13,8 @@ This page documents Fort Collins Creator Hub's K40 LASER cutter.
 
 ## Tips and Quirks
 
-* Inkscape is cross-platform software; it runs on Linux, Windows, and Mac.
+* Inkscape is cross-platform software; it runs on Linux, Windows, and Mac. Use the latest version available!
+* The K40 Whisperer website (linked above) has some training videos.
 * K40 Whisperer also runs on any of Linux, Windows, and Mac. Driver installation on Windows is a bit painful, especially if you want it to co-exist with the Corel Draw based LASER plugin. The SW is installed on the laptop attached to the LASER cutter at FCCH. Please don't fiddle with the driver installation! No drivers are required on Linux, although you may have to set up permissions to allow regular users to access the device.
 * Anything that's black in your SVG file will be engraved (treated as a bitmap image) by K40 Whisperer.
 * Anything that's red in your SVG file will be cut (treated as vector data) by K40 Whisperer.
