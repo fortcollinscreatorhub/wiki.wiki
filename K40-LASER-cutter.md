@@ -4,6 +4,12 @@
 
 This page documents Fort Collins Creator Hub's K40 LASER cutter.
 
+# Instruction Sheet
+
+The printed instructions that are (supposed to be) placed near the LASER cutter are at:
+
+https://docs.google.com/document/d/1YiOH6CCCIL68nYHwFuYqLQz8XH_TYdL9ES4ctNQ1IG4/edit?usp=sharing
+
 # New Software Flow: K40 Whisperer
 
 ## Data Flow
